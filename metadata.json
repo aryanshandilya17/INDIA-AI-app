@@ -1,0 +1,6 @@
+{
+  "name": "Twiggy Genie",
+  "description": "Order food safely from any AI assistant over authenticated Streamable HTTP MCP with Gemini tool calling, dietary and allergen enforcement, confirmation safety gates, and live evaluations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
